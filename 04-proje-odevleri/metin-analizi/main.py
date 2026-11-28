@@ -35,13 +35,9 @@ def metin_al():
 def metin_analiz(metin):
 
     kelimeler = re.findall(r"\b[^\W\d_]+\b", metin.lower())
-
     kelime_sayisi = len(kelimeler)
-
     en_sik = Counter(kelimeler).most_common(1)
-
     cumleler = re.split(r"[.!?]+", metin)
-
     cumle_sayisi = len([c for c in cumleler if c.strip()])
 
     if kelime_sayisi > 0:
@@ -65,7 +61,6 @@ def metin_analiz(metin):
 def kelime_ara(metin, kelime):
 
     desen = r"\b" + re.escape(kelime) + r"\b"
-
     eslesmeler = re.findall(desen, metin, re.IGNORECASE)
 
     return len(eslesmeler)
