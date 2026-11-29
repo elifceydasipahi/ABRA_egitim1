@@ -17,39 +17,32 @@ esleme = str.maketrans(alfabe, ters_alfabe)
 
 
 # 2. Dosya okuma fonksiyonu
-
 def dosya_oku(dosya_adi):
     with open(dosya_adi, "r", encoding="utf-8") as dosya:
         return dosya.read()
 
 
 # 3. Dosya yazma fonksiyonu
-
 def dosya_yaz(dosya_adi, metin):
     with open(dosya_adi, "w", encoding="utf-8") as dosya:
         dosya.write(metin)
 
 
 # 4. Atbash şifreleme ve şifre çözme fonksiyonu
-
-def atbash(metin):
+def sifre(metin):
     return metin.translate(esleme)
 
 
 # 5. Süre ölçme fonksiyonu
-
 def sure_olc(fonksiyon, *args):
     baslangic = time.perf_counter()
-
     sonuc = fonksiyon(*args)
-
     bitis = time.perf_counter()
 
     return sonuc, bitis - baslangic
 
 
 # 6. Raporlama fonksiyonu
-
 def rapor_yaz(islem, giris, cikis, sure):
     with open("rapor.txt", "a", encoding="utf-8") as dosya:
         dosya.write(
@@ -62,7 +55,6 @@ def rapor_yaz(islem, giris, cikis, sure):
 
 
 # 7. Ana program
-
 def main():
 
     while True:
@@ -95,7 +87,7 @@ def main():
         try:
             metin = dosya_oku(giris_dosyasi)
 
-            sonuc, sure = sure_olc(atbash, metin)
+            sonuc, sure = sure_olc(sifre, metin)
 
             dosya_yaz(cikis_dosyasi, sonuc)
 
