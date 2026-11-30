@@ -63,6 +63,7 @@ def main():
         print("1 - Metin şifrele")
         print("2 - Şifre çöz")
         print("3 - Çıkış")
+        print("4 - klavyeden metin sifreleme")
 
         secim = input("Seçiminiz: ")
 
@@ -78,14 +79,22 @@ def main():
             print("Program sonlandırıldı.")
             break
 
+        elif secim == "4":
+            islem = "sifreleme"
+            cikis_dosyasi = "sifreli.txt"
+
         else:
             print("Geçersiz seçim!")
             continue
 
-        giris_dosyasi = input("Giriş dosyasının adı: ")
-
         try:
-            metin = dosya_oku(giris_dosyasi)
+            if secim == "4":
+                metin = input("metni gir: ")
+                giris_dosyasi = "klavye"
+
+            else:
+                giris_dosyasi = input("giris dosyasinin adi : ")
+                metin = dosya_oku(giris_dosyasi)
 
             sonuc, sure = sure_olc(sifre, metin)
 
@@ -94,6 +103,7 @@ def main():
             rapor_yaz(islem, giris_dosyasi, cikis_dosyasi, sure)
 
             print(f"\n{islem} işlemi tamamlandı.")
+            print(f"sonuc: {sonuc}")
             print(f"Çıkış dosyası: {cikis_dosyasi}")
             print(f"İşlem süresi: {sure:.9f} saniye")
 
