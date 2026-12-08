@@ -1,0 +1,59 @@
+{
+    "kitaplar": [
+        {
+            "isbn": "9789750719387",
+            "kitap_adi": "Sefiller",
+            "yazar": "Victor Hugo",
+            "adet": 5,
+            "mevcut_adet": 5
+        },
+        {
+            "isbn": "9789750718533",
+            "kitap_adi": "Suç ve Ceza",
+            "yazar": "Fyodor Dostoyevski",
+            "adet": 3,
+            "mevcut_adet": 3
+        },
+        {
+            "isbn": "23456789098765",
+            "kitap_adi": "simyaci",
+            "yazar": "paulo coelho",
+            "adet": 4,
+            "mevcut_adet": 4
+        },
+        {
+            "isbn": "9780451524935",
+            "kitap_adi": "1984",
+            "yazar": "George Orwell",
+            "adet": 2,
+            "mevcut_adet": 2
+        },
+        {
+            "isbn": "123456789",
+            "kitap_adi": "mertin eden",
+            "yazar": "bla bla",
+            "adet": 2,
+            "mevcut_adet": 2
+        }
+    ],
+    "odunc_kayitlari": [
+        {
+            "odunc_id": 1,
+            "isbn": "9789750719387",
+            "kisi_adi": "elif",
+            "iade_edildi": true
+        },
+        {
+            "odunc_id": 2,
+            "isbn": "9780451524935",
+            "kisi_adi": "Test Kullanıcısı",
+            "iade_edildi": true
+        },
+        {
+            "odunc_id": 3,
+            "isbn": "123456789",
+            "kisi_adi": "elif",
+            "iade_edildi": true
+        }
+    ]
+}
